@@ -58,10 +58,10 @@ export default function Header({ lang = 'en' }) {
           <Link href={`/${lang}`} className="flex items-center space-x-3">
             <div className="relative w-48 h-12">
               <Image
-                src=\"https://sl-engineering.com/src/img/SL%20Engineering.png\"
-                alt=\"SL Engineering Logo\"
+                src="https://sl-engineering.com/src/img/SL%20Engineering.png"
+                alt="SL Engineering Logo"
                 fill
-                className=\"object-contain\"
+                className="object-contain"
                 priority
               />
             </div>
@@ -73,10 +73,10 @@ export default function Header({ lang = 'en' }) {
               <Link
                 key={link.href}
                 href={link.href}
-                className=\"text-gray-700 hover:text-blue-600 transition-colors text-sm font-semibold relative group\"
+                className="text-gray-700 hover:text-blue-600 transition-colors text-sm font-semibold relative group"
               >
                 {link.label}
-                <span className=\"absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full\"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
               </Link>
             ))}
           </nav>
