@@ -73,10 +73,10 @@ export default function Header({ lang = 'en' }) {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-gray-700 hover:text-blue-600 transition-colors text-sm font-semibold relative group"
+                className="text-slate-700 hover:text-slate-900 transition-colors text-sm font-semibold relative group"
               >
                 {link.label}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-300 group-hover:w-full"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-600 transition-all duration-300 group-hover:w-full"></span>
               </Link>
             ))}
           </nav>
@@ -85,7 +85,7 @@ export default function Header({ lang = 'en' }) {
           <div className="hidden lg:flex items-center space-x-4">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="sm" className="text-gray-700 hover:text-blue-600 hover:bg-blue-50">
+                <Button variant="ghost" size="sm" className="text-slate-700 hover:text-slate-900 hover:bg-slate-100">
                   <Globe className="w-4 h-4 mr-2" />
                   {lang.toUpperCase()}
                 </Button>
@@ -101,7 +101,7 @@ export default function Header({ lang = 'en' }) {
             </DropdownMenu>
 
             <Link href={`/${lang}/contact`}>
-              <Button className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white shadow-lg hover:shadow-xl transition-all duration-300 px-6">
+              <Button className="bg-slate-900 text-white hover:bg-slate-800 shadow-md hover:shadow-lg transition-all duration-300 px-6 font-semibold">
                 Request a Quote
               </Button>
             </Link>
