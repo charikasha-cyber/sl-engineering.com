@@ -101,8 +101,8 @@ const HomePage = () => {
       </section>
 
       {/* About Section */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-6">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
@@ -129,7 +129,7 @@ const HomePage = () => {
               <img
                 src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80"
                 alt="SL Engineering Team"
-                className="rounded-2xl shadow-xl"
+                className="rounded-2xl shadow-xl w-full"
               />
               <div className="absolute -bottom-6 -right-6 bg-blue-600 text-white rounded-xl p-6 shadow-xl">
                 <p className="text-3xl font-bold">ISO</p>
@@ -141,8 +141,8 @@ const HomePage = () => {
       </section>
 
       {/* What Sets Us Apart */}
-      <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-gradient-to-b from-gray-50 to-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               {language === 'de' ? 'Was uns Auszeichnet' : 'What Sets Us Apart'}
@@ -201,8 +201,8 @@ const HomePage = () => {
       </section>
 
       {/* Products Preview */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -255,8 +255,8 @@ const HomePage = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-700">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-700 w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               { icon: Award, value: 'ISO 9001:2015', label: language === 'de' ? 'Zertifiziert' : 'Certified' },
@@ -275,8 +275,8 @@ const HomePage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-24 bg-gray-50 w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
             {language === 'de'
               ? 'Lassen Sie uns etwas Zuverlässiges bauen. Zusammen.'
