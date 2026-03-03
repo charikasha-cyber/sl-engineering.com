@@ -103,8 +103,8 @@ const AboutPage = () => {
       </section>
 
       {/* Core Strengths */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               {t('about.strengthsTitle')}
@@ -137,14 +137,14 @@ const AboutPage = () => {
       </section>
 
       {/* Why Clients Trust Us */}
-      <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-gradient-to-b from-gray-50 to-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <img
                 src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=600&q=80"
                 alt="Engineering Excellence"
-                className="rounded-2xl shadow-xl"
+                className="rounded-2xl shadow-xl w-full"
               />
             </div>
             <div className="space-y-8">
@@ -174,8 +174,8 @@ const AboutPage = () => {
       </section>
 
       {/* ISO Certification */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-6">
               <div className="inline-flex items-center gap-2 bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-medium">
@@ -193,7 +193,7 @@ const AboutPage = () => {
               <img
                 src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80"
                 alt="ISO Certification"
-                className="rounded-2xl shadow-xl"
+                className="rounded-2xl shadow-xl w-full"
               />
               <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-6">
                 <p className="text-3xl font-bold text-blue-600">ISO</p>
