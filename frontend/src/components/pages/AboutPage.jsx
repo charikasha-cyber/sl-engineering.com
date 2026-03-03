@@ -205,8 +205,8 @@ const AboutPage = () => {
       </section>
 
       {/* Infrastructure */}
-      <section className="py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-gray-50 w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               {t('about.infrastructureTitle')}
@@ -245,14 +245,14 @@ const AboutPage = () => {
       </section>
 
       {/* HSE Section */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="relative">
               <img
                 src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80"
                 alt="HSE Practices"
-                className="rounded-2xl shadow-xl"
+                className="rounded-2xl shadow-xl w-full"
               />
             </div>
             <div className="space-y-6">
@@ -282,8 +282,8 @@ const AboutPage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-gradient-to-r from-blue-600 to-blue-700">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="py-24 bg-gradient-to-r from-blue-600 to-blue-700 w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             {t('about.joinJourneyTitle')}
           </h2>
