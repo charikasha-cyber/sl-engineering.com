@@ -26,7 +26,7 @@ const ManufacturingPage = () => {
   const stages = language === 'de' ? qaStagesDE : qaStages;
 
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden w-full">
       {/* Hero Section */}
       <section className="relative py-24 bg-gradient-to-br from-sky-50 via-blue-50 to-white">
         <div className="absolute inset-0 overflow-hidden">
