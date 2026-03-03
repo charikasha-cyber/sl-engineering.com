@@ -32,13 +32,13 @@ const AboutPage = () => {
   const { t, language } = useLanguage();
 
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-hidden w-full">
       {/* Hero Section */}
-      <section className="relative py-24 bg-gradient-to-br from-sky-50 via-blue-50 to-white">
+      <section className="relative py-24 bg-gradient-to-br from-sky-50 via-blue-50 to-white w-full">
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50" />
         </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative w-full px-6 sm:px-12 lg:px-20 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 italic">
             {t('about.heroTitle')}
           </h1>
@@ -49,8 +49,8 @@ const AboutPage = () => {
       </section>
 
       {/* Evolution Section */}
-      <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-white w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-6">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
@@ -69,7 +69,7 @@ const AboutPage = () => {
               <img
                 src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=600&q=80"
                 alt="SL Engineering Evolution"
-                className="rounded-2xl shadow-xl"
+                className="rounded-2xl shadow-xl w-full"
               />
             </div>
           </div>
@@ -77,8 +77,8 @@ const AboutPage = () => {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-24 bg-gray-50 w-full">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid md:grid-cols-2 gap-8">
             <Card className="bg-white border-0 shadow-xl overflow-hidden">
               <CardContent className="p-10">
