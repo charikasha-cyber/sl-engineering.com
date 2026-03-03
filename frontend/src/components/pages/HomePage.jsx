@@ -1,7 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../context/LanguageContext';
-import { heroImages, products, coreStrengths } from '../../data/mockData';
+import { products, coreStrengths } from '../../data/mockData';
 import { Button } from '../ui/button';
 import { Card, CardContent } from '../ui/card';
 import {
@@ -12,9 +12,7 @@ import {
   TestTube,
   Globe,
   Shield,
-  ChevronLeft,
-  ChevronRight,
-  Ship,
+  Play,
   Factory,
   Users
 } from 'lucide-react';
@@ -29,43 +27,45 @@ const iconMap = {
 
 const HomePage = () => {
   const { t, language } = useLanguage();
-  const [currentSlide, setCurrentSlide] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % heroImages.length);
-    }, 5000);
-    return () => clearInterval(timer);
-  }, []);
-
-  const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % heroImages.length);
-  const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + heroImages.length) % heroImages.length);
 
   return (
-    <div className="overflow-hidden">
-      {/* Hero Section */}
-      <section className="relative min-h-[85vh] bg-gradient-to-br from-sky-50 via-blue-50 to-white">
-        {/* Decorative Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50" />
-          <div className="absolute bottom-0 left-0 w-64 h-64 bg-sky-100 rounded-full blur-2xl opacity-40" />
+    <div className="overflow-hidden w-full">
+      {/* Hero Section with Full Video */}
+      <section className="relative min-h-screen w-full">
+        {/* Video Background */}
+        <div className="absolute inset-0 w-full h-full overflow-hidden">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="absolute w-full h-full object-cover"
+            poster="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1920&q=80"
+          >
+            <source
+              src="https://videos.pexels.com/video-files/2257010/2257010-uhd_2560_1440_24fps.mp4"
+              type="video/mp4"
+            />
+          </video>
+          {/* Dark Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Left Content */}
-            <div className="space-y-8 animate-fade-in">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+        {/* Hero Content */}
+        <div className="relative z-10 w-full h-full min-h-screen flex items-center">
+          <div className="w-full px-6 sm:px-12 lg:px-20 py-24">
+            <div className="max-w-4xl animate-fade-in">
+              <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold text-white leading-tight mb-8">
                 <span className="block">{t('hero.title')}</span>
-                <span className="block text-blue-600">{t('hero.titleHighlight')}</span>
+                <span className="block text-blue-400">{t('hero.titleHighlight')}</span>
                 <span className="block">{t('hero.subtitle')}</span>
               </h1>
               
-              <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
+              <p className="text-lg md:text-xl text-gray-300 max-w-2xl leading-relaxed mb-10">
                 {t('hero.description')}
               </p>
 
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap gap-4 mb-10">
                 <Link to="/products">
                   <Button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 rounded-full text-base font-semibold shadow-lg hover:shadow-xl transition-all group">
                     {t('hero.exploreProducts')}
@@ -73,84 +73,29 @@ const HomePage = () => {
                   </Button>
                 </Link>
                 <Link to="/contact">
-                  <Button variant="outline" className="border-2 border-blue-600 text-blue-600 hover:bg-blue-50 px-8 py-6 rounded-full text-base font-semibold transition-all">
+                  <Button variant="outline" className="border-2 border-white text-white hover:bg-white/10 px-8 py-6 rounded-full text-base font-semibold transition-all">
                     {t('hero.requestQuote')}
                   </Button>
                 </Link>
               </div>
 
               {/* Badges */}
-              <div className="flex flex-wrap items-center gap-6 pt-4">
+              <div className="flex flex-wrap items-center gap-6">
                 {[t('hero.badge1'), t('hero.badge2'), t('hero.badge3')].map((badge, idx) => (
-                  <div key={idx} className="flex items-center gap-2">
-                    <CheckCircle2 className="w-5 h-5 text-green-500" />
-                    <span className="text-sm text-gray-600 font-medium">{badge}</span>
+                  <div key={idx} className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full">
+                    <CheckCircle2 className="w-5 h-5 text-green-400" />
+                    <span className="text-sm text-white font-medium">{badge}</span>
                   </div>
                 ))}
               </div>
             </div>
+          </div>
+        </div>
 
-            {/* Right - Image Carousel */}
-            <div className="relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
-                {heroImages.map((img, idx) => (
-                  <div
-                    key={idx}
-                    className={`absolute inset-0 transition-opacity duration-700 ${
-                      idx === currentSlide ? 'opacity-100' : 'opacity-0'
-                    }`}
-                  >
-                    <img
-                      src={img}
-                      alt={`Marine Engineering ${idx + 1}`}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                ))}
-                
-                {/* Navigation Arrows */}
-                <button
-                  onClick={prevSlide}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition-all"
-                >
-                  <ChevronLeft className="w-6 h-6 text-gray-700" />
-                </button>
-                <button
-                  onClick={nextSlide}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/80 hover:bg-white rounded-full flex items-center justify-center shadow-lg transition-all"
-                >
-                  <ChevronRight className="w-6 h-6 text-gray-700" />
-                </button>
-
-                {/* Dots */}
-                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
-                  {heroImages.map((_, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setCurrentSlide(idx)}
-                      className={`w-2 h-2 rounded-full transition-all ${
-                        idx === currentSlide
-                          ? 'w-6 bg-white'
-                          : 'bg-white/60 hover:bg-white/80'
-                      }`}
-                    />
-                  ))}
-                </div>
-              </div>
-
-              {/* Floating Stats */}
-              <div className="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-xl p-4 animate-float">
-                <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
-                    <Award className="w-6 h-6 text-blue-600" />
-                  </div>
-                  <div>
-                    <p className="text-2xl font-bold text-gray-900">25+</p>
-                    <p className="text-sm text-gray-500">{language === 'de' ? 'Jahre Erfahrung' : 'Years Experience'}</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+          <div className="w-8 h-12 border-2 border-white/50 rounded-full flex items-start justify-center p-2">
+            <div className="w-1 h-3 bg-white/80 rounded-full animate-pulse" />
           </div>
         </div>
       </section>
