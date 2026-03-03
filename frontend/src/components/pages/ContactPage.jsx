@@ -71,7 +71,7 @@ const ContactPage = () => {
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50" />
         </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative w-full px-6 sm:px-12 lg:px-20 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
             {t('contact.heroTitle')}
           </h1>
@@ -83,7 +83,7 @@ const ContactPage = () => {
 
       {/* Contact Form & Info */}
       <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16">
             {/* Contact Form */}
             <div>
@@ -330,7 +330,7 @@ const ContactPage = () => {
 
       {/* Global Delivery & Social */}
       <section className="py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid md:grid-cols-2 gap-12">
             {/* Global Delivery */}
             <Card className="bg-white border-0 shadow-xl overflow-hidden">

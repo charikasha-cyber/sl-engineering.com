@@ -50,7 +50,7 @@ const ProductsPage = () => {
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 -right-40 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-50" />
         </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative w-full px-6 sm:px-12 lg:px-20 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4">
             {t('products.heroTitle')}
           </h1>
@@ -63,7 +63,7 @@ const ProductsPage = () => {
 
       {/* Products Tabs */}
       <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
             <TabsList className="w-full max-w-md mx-auto grid grid-cols-2 mb-12 bg-gray-100 p-1 rounded-full">
               <TabsTrigger
@@ -202,7 +202,7 @@ const ProductsPage = () => {
 
       {/* Materials Section */}
       <section className="py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-6">
               <h2 className="text-3xl font-bold text-gray-900">{t('products.materialsTitle')}</h2>
@@ -239,7 +239,7 @@ const ProductsPage = () => {
 
       {/* Engineering Section */}
       <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <img
@@ -272,7 +272,7 @@ const ProductsPage = () => {
 
       {/* Global Delivery */}
       <section className="py-24 bg-gradient-to-r from-blue-600 to-blue-700">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-6 sm:px-12 lg:px-20">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="text-white space-y-6">
               <Truck className="w-12 h-12 text-blue-200" />
