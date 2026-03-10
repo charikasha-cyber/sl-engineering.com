@@ -1,0 +1,164 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "MarineTrade Pro",
+      "aesthetic": "Maritime Industrial Precision",
+      "core_values": ["Reliability", "Global Scale", "Technical Accuracy", "Efficiency"],
+      "emotional_tone": "Trustworthy, Industrial, Professional, Direct"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Barlow Condensed, sans-serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight uppercase",
+        "h2": "text-3xl md:text-5xl font-bold tracking-tight uppercase",
+        "h3": "text-2xl md:text-3xl font-semibold tracking-normal",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm font-medium tracking-wide text-muted-foreground uppercase"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F172A",
+          "foreground": "#F8FAFC",
+          "description": "Deep Navy - Represents the ocean depth and authority."
+        },
+        "secondary": {
+          "DEFAULT": "#64748B",
+          "foreground": "#F8FAFC",
+          "description": "Steel Grey - Represents industrial metal and machinery."
+        },
+        "accent": {
+          "DEFAULT": "#F97316",
+          "foreground": "#FFFFFF",
+          "description": "Safety Orange - High visibility for RFQs and CTAs."
+        },
+        "background": {
+          "DEFAULT": "#F8FAFC",
+          "dark": "#020617",
+          "description": "Ice Blue Tint / Off-White - Clean, technical workspace."
+        },
+        "surface": {
+          "DEFAULT": "#FFFFFF",
+          "dark": "#0F172A",
+          "description": "Pure white for data containers."
+        },
+        "border": {
+          "DEFAULT": "#E2E8F0",
+          "dark": "#1E293B"
+        }
+      },
+      "usage_rules": {
+        "gradients": "FORBIDDEN. Use solid, flat colors only.",
+        "shadows": "Minimal. Use 'shadow-sm' or 'shadow-none' with 'border' for definition.",
+        "text_contrast": "Always use Slate-900 for main text, Slate-500 for secondary. Never pure black."
+      }
+    },
+    "layout": {
+      "spacing_scale": "Generous. Use p-8, p-12 for sections. p-4 for card internals.",
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "grid_system": {
+        "bento_hero": "grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6 h-auto md:h-[600px]",
+        "directory_list": "flex flex-col gap-0 divide-y divide-border border border-border",
+        "product_specs": "grid grid-cols-1 md:grid-cols-2 gap-12 items-start"
+      },
+      "border_radius": {
+        "default": "rounded-sm",
+        "buttons": "rounded-sm",
+        "cards": "rounded-sm",
+        "inputs": "rounded-none"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-sm font-bold uppercase tracking-wider h-12 px-8",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-sm font-medium h-12 px-6",
+        "accent": "bg-accent text-accent-foreground hover:bg-accent/90 rounded-sm font-bold uppercase tracking-wider shadow-lg shadow-accent/20 h-12 px-8",
+        "outline": "border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground rounded-sm font-bold uppercase h-12 px-8"
+      },
+      "cards": {
+        "style": "bg-card border border-border shadow-sm hover:border-primary/50 transition-colors duration-300",
+        "content_padding": "p-6"
+      },
+      "inputs": {
+        "style": "rounded-none border-2 border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      },
+      "navigation": {
+        "style": "sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60"
+      }
+    },
+    "visual_assets": {
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px or 2px. Sharp, technical look.",
+        "preferred_icons": ["Anchor", "Ship", "Container", "Wrench", "Search", "MapPin", "Globe", "ShieldCheck"]
+      },
+      "images": {
+        "hero_main": {
+          "url": "https://images.unsplash.com/photo-1688786063751-a91b041b7821?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwxfHxjb250YWluZXIlMjBzaGlwJTIwb2NlYW58ZW58MHx8fHwxNzczMTQ4NDc3fDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Massive container ship navigating open ocean",
+          "usage": "Homepage Hero Background or Main Visual"
+        },
+        "global_trade": {
+          "url": "https://images.unsplash.com/photo-1692971909740-5dab3eaddd54?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxjYXJnbyUyMHBvcnQlMjBhZXJpYWwlMjB2aWV3fGVufDB8fHx8MTc3MzE0ODQ4Nnww&ixlib=rb-4.1.0&q=85",
+          "alt": "Aerial view of Rotterdam port",
+          "usage": "About Us or Global Network section"
+        },
+        "technical_parts": {
+          "url": "https://images.unsplash.com/photo-1601924925166-22a19c485db7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxzaGlueSUyMG1ldGFsJTIwaW5kdXN0cmlhbCUyMGdlYXJzJTIwY2xlYW58ZW58MHx8fHwxNzczMTQ4NTAzfDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Precision steel industrial tool",
+          "usage": "Spare Parts Category or RFQ Form Header"
+        },
+        "technology_bridge": {
+          "url": "https://images.unsplash.com/photo-1688413399300-70f1cc8bb053?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBzaGlwJTIwYnJpZGdlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzczMTQ4NTA4fDA&ixlib=rb-4.1.0&q=85",
+          "alt": "Modern ship bridge monitors",
+          "usage": "Dashboard Login or Tech Specs section"
+        }
+      }
+    },
+    "motion": {
+      "hover_effects": "transition-all duration-200 ease-in-out hover:border-primary hover:shadow-md",
+      "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+      "micro_interactions": "Active states should feel 'clicky' and instant, not floaty."
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Implement the 'Maritime Industrial Precision' aesthetic strictly.",
+      "Use 'Barlow Condensed' for all headings (h1-h6) to give that shipping container stencil look.",
+      "Use 'Manrope' for all body text and data tables for maximum legibility.",
+      "The primary color is Deep Navy (#0F172A). Use it for headers, primary buttons, and footers.",
+      "The accent color is Safety Orange (#F97316). Use it SPARINGLY for 'Request Quote' buttons and critical alerts.",
+      "Avoid rounded corners > 4px. Keep everything sharp, boxy, and industrial.",
+      "For the Directory Listing, do NOT use card grids. Use dense, information-rich list views (like a manifest).",
+      "Ensure all forms (RFQ, Login) look like official technical documents (borders, clear labels, mono-spaced inputs if needed)."
+    ],
+    "specific_pages": {
+      "homepage": "Use a 'Bento Grid' layout. Hero image (Ship) takes 2/3 width. Side blocks for 'Urgent RFQs' and 'Top Categories'.",
+      "supplier_profile": "Header should look like a company letterhead. Tabbed interface for 'Products', 'Certifications', 'Contact'.",
+      "rfq_form": "Multi-step wizard. Step 1: Part Details. Step 2: Quantity/Logistics. Step 3: Contact. Use a progress bar.",
+      "dashboard": "Sidebar navigation (dark navy). White content area. Data tables with zebra striping for readability."
+    },
+    "accessibility": [
+      "Ensure text contrast is at least 4.5:1. The Navy/White combo is safe.",
+      "All images must have alt text.",
+      "Forms must have visible focus states (use the orange accent for focus rings)."
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use gradients. Flat colors only.",
+    "Do not use 'Inter' font.",
+    "Do not use rounded buttons (pill shape). Use rectangles.",
+    "Always use 'lucide-react' for icons.",
+    "Use 'sonner' for toast notifications.",
+    "Add 'data-testid' to all interactive elements."
+  ]
+}
